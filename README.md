@@ -34,15 +34,9 @@ I’m an aspiring Psychology undergraduate, curious about how **music, emotion, 
 
 I’m especially interested in how a song can hold a feeling, how memories shape the way we listen, and how creative spaces can help people understand themselves.
 
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="380" alt="animated coding gif"/>
-
 ```text
 ♪ a little world of thoughts, feelings, and melodies ♪
 ```
-
-</div>
 
 ---
 
@@ -95,8 +89,6 @@ I’m especially interested in how a song can hold a feeling, how memories shape
 └──────────────────────────────────────────────────┘
 ```
 
-<img src="https://media.tenor.com/0Y8Ym0Y8XkYAAAAi/leon-kennedy-resident-evil.gif" width="420" alt="Leon Kennedy animated gif"/>
-
 </div>
 
 Leon S. Kennedy is my favorite Resident Evil character — calm under pressure, loyal, and somehow always walking into impossible situations like it is just another Tuesday.
@@ -131,8 +123,6 @@ LEON S. KENNEDY
 │  ♡  STATUS: forever in my heart file              │
 └──────────────────────────────────────────────────┘
 ```
-
-<img src="https://media.tenor.com/9V7XjKZ5XkYAAAAi/jungkook-bts.gif" width="420" alt="Jungkook animated gif"/>
 
 ### ♪ NOW PLAYING: JUNGKOOK
 
@@ -197,8 +187,6 @@ JUNGKOOK PLAYLIST
 ```
 
 <div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="330" alt="maple leaf animation placeholder"/>
 
 [![Canada](https://img.shields.io/badge/🍁_FUTURE_DESTINATION-CANADA-FF4D4D?style=for-the-badge&logo=canada&logoColor=white)](#-canada-quest)
 [![Psychology](https://img.shields.io/badge/🧠_FUTURE_MAJOR-PSYCHOLOGY-8A7BFF?style=for-the-badge&logo=brain&logoColor=white)](#-research-interests)
