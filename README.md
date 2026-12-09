@@ -187,28 +187,6 @@ STATUS: comfort character unlocked ♡
 
 <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="380" alt="music animation"/>
 
-### ♪ NOW PLAYING: JUNGKOOK
-
-[![♪ SEVEN](https://img.shields.io/badge/♪_SEVEN-CBA6F7?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Seven+feat+Latto)
-
-[![♪ 3D](https://img.shields.io/badge/♪_3D-8A7BFF?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+3D+feat+Jack+Harlow)
-
-[![♪ STANDING NEXT TO YOU](https://img.shields.io/badge/♪_STANDING_NEXT_TO_YOU-F5D0FE?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Standing+Next+to+You)
-
-[![♪ CLOSER TO YOU](https://img.shields.io/badge/♪_CLOSER_TO_YOU-B39DDB?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Closer+to+You+feat+Major+Lazer)
-
-[![♪ YES OR NO](https://img.shields.io/badge/♪_YES_OR_NO-9D8DF1?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Yes+or+No)
-
-[![♪ PLEASE DON'T CHANGE](https://img.shields.io/badge/♪_PLEASE_DON%27T_CHANGE-CBA6F7?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Please+Don%27t+Change+feat+DJ+Snake)
-
-[![♪ HATE YOU](https://img.shields.io/badge/♪_HATE_YOU-8A7BFF?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Hate+You)
-
-[![♪ SOMEBODY](https://img.shields.io/badge/♪_SOMEBODY-B39DDB?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Somebody)
-
-[![♪ TOO SAD TO DANCE](https://img.shields.io/badge/♪_TOO_SAD_TO_DANCE-F5D0FE?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Too+Sad+to+Dance)
-
-[![♪ SHOT GLASS OF TEARS](https://img.shields.io/badge/♪_SHOT_GLASS_OF_TEARS-9D8DF1?style=for-the-badge&logo=spotify&logoColor=white)](https://www.youtube.com/results?search_query=Jung+Kook+Shot+Glass+of+Tears)
-
 </div>
 
 ```text
