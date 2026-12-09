@@ -63,8 +63,6 @@ I’m especially interested in how a song can hold a feeling, how memories shape
 ♪ a little world of thoughts, feelings, and melodies ♪
 ```
 
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360" alt="animated coding gif"/>
-
 </div>
 
 ---
