@@ -296,7 +296,6 @@ STATUS: forever on repeat ♡
 ╚══════════════════════════════════════════════════╝
 ```
 
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="330" alt="Canada animation"/>
 
 [![Canada](https://img.shields.io/badge/🍁_FUTURE_DESTINATION-CANADA-FF4D4D?style=for-the-badge&logo=canada&logoColor=white)](#-canada-quest)
 [![Psychology](https://img.shields.io/badge/🧠_FUTURE_MAJOR-PSYCHOLOGY-8A7BFF?style=for-the-badge&logo=brain&logoColor=white)](#-research-interests)
